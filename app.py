@@ -20,7 +20,7 @@ app = Flask(__name__)
 
 # Valid API keys
 VALID_API_KEYS = {
-    "Sunil"
+    "FORFRIENDS"
 }
 
 # Like limit tracking
